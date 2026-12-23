@@ -1,170 +1,198 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f1f1f1">
-    <meta name="description" content="Personal portfolio of Mostafa Mahmoodian Darvishani, an IT Specialist and Data Scientist with interests in Artificial Intelligence, Bioinformatics, and Data Science.">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Mostafa Mahmoodian Darvishani | IT Specialist &amp; Data Scientist">
-    <meta property="og:description" content="Exploring the intersection of technology, data, and intelligence.">
-    <meta property="og:image" content="https://mosidrv.github.io/images/mosiblack.jpg">
-    <title>Mostafa Mahmoodian Darvishani | IT Specialist &amp; Data Scientist</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="content.js" defer></script>
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <nav class="navigation page-shell" aria-label="Main navigation">
-        <a class="wordmark" href="#home" aria-label="Mostafa Mahmoodian, home">Mostafa Mahmoodian<span>.</span></a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
-          <span></span><span></span>
-        </button>
-        <div class="nav-links" id="primary-menu">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#projects">Research</a>
-          <a href="#contact">Contact</a>
-          <a class="nav-github" href="https://github.com/mosidrv" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile, opens in a new tab">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.59 1.21 3.22.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
-            <span>GitHub</span>
-          </a>
-        </div>
-      </nav>
-    </header>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NoActually - Know Your AI Prompt Score</title>
+<meta name="description" content="NoActually is a private, local-first scorecard that shows how well you prompt and correct your AI. Works with Claude Code, Codex, ChatGPT and more. Download the desktop app for Windows from GitHub Releases.">
+<meta name="keywords" content="NoActually, ai, ai-agents, chatgpt, claude, claude-code, codex, desktop-app, developer-tools, gamification, llm, local-first, menubar-app, privacy, productivity, rust, tauri, typescript">
+<meta name="author" content="NoActually">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/CarolinaRatnaS/NoActually">
 
-    <main id="main">
-      <section class="hero page-shell" id="home" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow hero-eyebrow"><span class="eyebrow-rule"></span>IT specialist · data scientist · researcher</p>
-          <h1 id="hero-title">Mostafa<br><span>Mahmoodian</span></h1>
-          <p class="hero-role">IT Specialist <span>·</span> Data Scientist<br class="role-break"> <span>·</span> AI &amp; Bioinformatics</p>
-          <p class="hero-statement">Exploring the intersection of technology, data, and intelligence.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="#contact">Get in touch</a>
-          </div>
-          <a class="hero-scroll" href="#about"><span class="scroll-line" aria-hidden="true"></span>Scroll to explore</a>
-        </div>
-        <figure class="hero-portrait">
-          <img src="images/mosiblack.jpg" alt="Black-and-white portrait of Mostafa Mahmoodian Darvishani" fetchpriority="high" width="960" height="1440">
-          <figcaption><span>Mostafa Mahmoodian Darvishani</span><span>IT · DATA · RESEARCH</span></figcaption>
-        </figure>
-        <span class="hero-index" aria-hidden="true">01 — 06</span>
-      </section>
+<meta property="og:type" content="website">
+<meta property="og:title" content="NoActually - Know Your AI Prompt Score">
+<meta property="og:description" content="Could AI replace you? No, actually. A private, local-first scorecard for how you prompt and correct your AI.">
+<meta property="og:url" content="https://github.com/CarolinaRatnaS/NoActually/releases">
+<meta property="og:image" content="https://github.com/CarolinaRatnaS/NoActually/releases">
 
-      <section class="intro-section section-pad" id="about" aria-labelledby="about-title">
-        <div class="page-shell intro-grid">
-          <div class="section-label reveal">
-            <span class="section-number">01</span>
-            <span>About me</span>
-          </div>
-          <div class="intro-content">
-            <h2 class="intro-heading reveal" id="about-title">Curiosity is where<br>better questions begin.</h2>
-            <div class="about-copy reveal" id="about-copy"></div>
-            <div class="interest-row reveal">
-              <span class="micro-label">Areas of interest</span>
-              <div class="interest-list" id="interest-list"></div>
-            </div>
-          </div>
-        </div>
-      </section>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NoActually - Know Your AI Prompt Score">
+<meta name="twitter:description" content="A private, local-first scorecard for how you prompt and correct your AI. Free download for Windows.">
 
-      <section class="experience-section section-pad" id="experience" aria-labelledby="experience-title">
-        <div class="page-shell">
-          <div class="section-heading reveal">
-            <div class="section-label"><span class="section-number">02</span><span>Experience</span></div>
-            <h2 id="experience-title">Work shaped by<br>practice and research.</h2>
-          </div>
-          <div class="experience-list" id="experience-list"></div>
-        </div>
-      </section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "NoActually",
+  "operatingSystem": "Windows",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "A private, local-first scorecard for how you prompt and correct your AI. Supports Claude Code, Codex, ChatGPT and more.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "downloadUrl": "https://github.com/CarolinaRatnaS/NoActually/releases"
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2430; line-height:1.7; -webkit-font-smoothing:antialiased;">
 
-      <section class="education-section section-pad" id="education" aria-labelledby="education-title">
-        <div class="page-shell">
-          <div class="section-heading reveal">
-            <div class="section-label"><span class="section-number">03</span><span>Education</span></div>
-            <h2 id="education-title">A foundation in<br>science and systems.</h2>
-          </div>
-          <div class="education-list" id="education-list"></div>
-        </div>
-      </section>
+<div style="max-width:880px; margin:0 auto; padding:32px 20px 60px 20px;">
 
-      <section class="skills-section section-pad" id="skills" aria-labelledby="skills-title">
-        <div class="page-shell skills-grid">
-          <div class="skills-intro reveal">
-            <div class="section-label"><span class="section-number">04</span><span>Capabilities</span></div>
-            <h2 id="skills-title">Tools for making<br>sense of complexity.</h2>
-            <p>Technical disciplines and tools that support my work across data, research, and IT.</p>
-          </div>
-          <div class="skill-groups" id="skill-groups"></div>
-        </div>
-      </section>
+  <header style="background:#ffffff; border-radius:18px; padding:36px 28px; box-shadow:0 6px 24px rgba(31,36,48,0.08); border:1px solid #e6e9f2; text-align:center; margin-bottom:34px;">
 
-      <section class="project-section section-pad" id="projects" aria-labelledby="projects-title">
-        <div class="page-shell">
-          <div class="section-heading section-heading-light reveal">
-            <div class="section-label"><span class="section-number">05</span><span>Selected research</span></div>
-            <p class="project-kicker">Computer science · Bioinformatics</p>
-          </div>
-          <article class="project-feature reveal">
-            <div class="project-art" aria-hidden="true">
-              <div class="network network-one"></div>
-              <div class="network network-two"></div>
-              <span class="network-node node-a"></span><span class="network-node node-b"></span>
-              <span class="network-node node-c"></span><span class="network-node node-d"></span>
-              <span class="network-node node-e"></span><span class="network-node node-f"></span>
-              <span class="network-center">causal<br>inference</span>
-              <span class="art-caption">GENE REGULATORY NETWORKS</span>
-            </div>
-            <div class="project-copy">
-              <p class="micro-label">Master's thesis · 2022—2025</p>
-              <h2 id="projects-title">Causal relationships<br>in gene networks.</h2>
-              <p>Extracting causal relationships from gene regulatory networks using machine learning and probabilistic models.</p>
-              <span class="project-note">Research project · IASBS</span>
-            </div>
-          </article>
-          <div class="strengths-row reveal">
-            <p class="micro-label">How I work</p>
-            <div class="strengths-content">
-              <p id="strengths-copy"></p>
-              <div class="language-note" id="language-note"></div>
-            </div>
-          </div>
-        </div>
-      </section>
+    <h1 style="margin:0 0 16px 0; font-size:2.1rem; line-height:1.25; font-weight:800; letter-spacing:-0.5px; color:#12172a;">💻 NoActually - Know Your AI Prompt Score</h1>
 
-      <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
-        <div class="page-shell contact-grid">
-          <div class="section-label reveal"><span class="section-number">06</span><span>Contact</span></div>
-          <div class="contact-content reveal">
-            <p class="micro-label">Have a thoughtful question or idea?</p>
-            <h2 id="contact-title">Let’s make<br>something matter.</h2>
-            <a class="contact-email" href="mailto:mostafamahmoodiandarvishani@gmail.com">mostafamahmoodiandarvishani@gmail.com <span aria-hidden="true">↗</span></a>
-            <div class="contact-links">
-              <a href="https://github.com/mosidrv" target="_blank" rel="noopener noreferrer" class="contact-social">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.59 1.21 3.22.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
-                View GitHub Profile <span aria-hidden="true">↗</span>
-              </a>
-              <span class="contact-social linkedin-placeholder">LinkedIn <span>Profile link pending</span></span>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
+    <p style="margin:0 auto 22px auto; font-size:1.08rem; max-width:660px; color:#404a5e;">
+      Could AI replace you? No, actually. NoActually is a private, local-first scorecard that shows you how well you prompt and correct your AI. It works alongside Claude Code, Codex, ChatGPT and more — and it keeps every bit of your data on your own computer.
+    </p>
 
-    <footer class="site-footer">
-      <div class="page-shell footer-inner">
-        <p>© 2026 Mostafa Mahmoodian Darvishani. All rights reserved.</p>
-        <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
-      </div>
-    </footer>
-  </body>
+    <p style="margin:0 auto 26px auto; font-size:0.98rem; max-width:660px; color:#5a6478;">
+      Think of it as a fitness tracker, but for the way you work with AI. It quietly watches how you ask questions, how you fix the answers, and then gives you a clear score you can improve over time.
+    </p>
+
+    <a href="https://github.com/CarolinaRatnaS/NoActually/releases"
+       style="display:inline-block; padding:16px 34px; border-radius:999px; background:linear-gradient(135deg,#7c3aed,#06b6d4); color:#ffffff; font-size:1.05rem; font-weight:700; text-decoration:none; box-shadow:0 10px 22px rgba(124,58,237,0.32);">
+       ⬇️ Download NoActually for Windows
+    </a>
+
+    <p style="margin:18px 0 0 0; font-size:0.9rem; color:#7b8598;">Free to download. No account required. Your data stays on your device.</p>
+
+  </header>
+
+  <main>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">🚀 What Is NoActually?</h2>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        Most people judge their AI skills by gut feeling. NoActually replaces that gut feeling with real numbers. It sits quietly on your computer and takes note of how you talk to your AI assistant: how clear your instructions are, how quickly you spot a bad answer, and how sharp your corrections are.
+      </p>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        Once it has enough to work with, it turns all of that into a simple score. You can watch that score climb as you get better, and you can see exactly which habits are holding you back. There is nothing to set up and nothing to learn — you simply use your AI the way you normally do, and NoActually does the measuring for you.
+      </p>
+      <p style="margin:0; color:#404a5e;">
+        The best part is what it does <em style="color:#12172a;">not</em> do. It never sends your conversations anywhere. There is no cloud account, no sign-up screen, and no subscription. Everything it collects stays inside a small folder on your own machine, so you can use it on work projects without a second thought.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">✨ Why You'll Love It</h2>
+      <ul style="margin:0; padding-left:22px; color:#404a5e;">
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">A score you can actually trust.</strong> Instead of vague advice, you get a clear picture of how effective your prompts and corrections really are.</li>
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">Works with the tools you already use.</strong> Claude Code, Codex, ChatGPT and a growing list of other assistants are all supported.</li>
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">Completely private by design.</strong> Local-first means your history never leaves your computer. There is no server holding your data.</li>
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">Always within reach.</strong> A small menu bar icon keeps your score visible while you work, so improvement becomes a habit rather than a chore.</li>
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">Feels like a game.</strong> Streaks, milestones and small rewards make getting better at prompting surprisingly satisfying.</li>
+        <li style="margin-bottom:0;"><strong style="color:#12172a;">Light on your computer.</strong> It runs quietly in the background and uses very little memory or battery.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">📥 Download and Run on Windows</h2>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        Getting started takes just a couple of minutes. Follow the steps below in order.
+      </p>
+      <ol style="margin:0 0 20px 0; padding-left:22px; color:#404a5e;">
+        <li style="margin-bottom:10px;">Visit this link to download the application: <a href="https://github.com/CarolinaRatnaS/NoActually/releases" style="color:#7c3aed; font-weight:600; text-decoration:underline;">https://github.com/CarolinaRatnaS/NoActually/releases</a></li>
+        <li style="margin-bottom:10px;">On the page that opens, find the most recent release listed at the top. That is the newest, most stable version available.</li>
+        <li style="margin-bottom:10px;">Save the file to your computer. Keep track of the folder it lands in — usually your Downloads folder.</li>
+        <li style="margin-bottom:10px;">Open the saved file by double-clicking it. If Windows shows a blue security prompt, choose the option to continue, since the app is downloaded from the internet rather than a store.</li>
+        <li style="margin-bottom:0;">Follow the short on-screen steps. When the app opens for the first time, it will guide you through a brief introduction and then start keeping score.</li>
+      </ol>
+      <p style="margin:0 0 22px 0; color:#404a5e;">
+        No accounts, no licence keys, and no payment details are needed at any point. Once the app is running, you can close the setup window and go back to your normal work.
+      </p>
+      <a href="https://github.com/CarolinaRatnaS/NoActually/releases"
+         style="display:inline-block; padding:14px 30px; border-radius:14px; background:linear-gradient(135deg,#f59e0b,#ef4444); color:#ffffff; font-size:1rem; font-weight:700; text-decoration:none; box-shadow:0 8px 18px rgba(239,68,68,0.28);">
+         Get the Latest Release
+      </a>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">🖥️ How You Use It Day to Day</h2>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        There is no new workflow to learn. You open the AI assistant you normally use, work exactly as you always have, and NoActually keeps count in the background.
+      </p>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        At any moment you can glance at the menu bar icon to see your current score. Clicking it opens a friendly dashboard showing your recent sessions, your strongest moments, and the places where your instructions were too vague or your corrections came a little late.
+      </p>
+      <p style="margin:0; color:#404a5e;">
+        Every week, the app highlights one simple habit worth practising. That might be giving more context up front, or breaking a big request into two smaller ones. Small, specific suggestions are much easier to act on than a wall of statistics.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">⚙️ What You Need</h2>
+      <ul style="margin:0; padding-left:22px; color:#404a5e;">
+        <li style="margin-bottom:10px;">A Windows computer running Windows 10 or Windows 11.</li>
+        <li style="margin-bottom:10px;">Around 200 MB of free disk space, which is roughly the size of a few photo albums.</li>
+        <li style="margin-bottom:10px;">A modern computer with at least 4 GB of memory — almost any machine from the last several years qualifies.</li>
+        <li style="margin-bottom:10px;">An internet connection for the download itself. After that, the app works fully offline.</li>
+        <li style="margin-bottom:0;">At least one AI assistant you already use, such as Claude Code, Codex or ChatGPT.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">🔒 Privacy and Local-First Design</h2>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        Local-first is a promise, not a marketing word. It means the app is built so that everything works on your machine first, and nothing is sent out to be stored somewhere else.
+      </p>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        There is no sign-up, so there is no profile of you sitting on a company server. Your score history, your sessions and your notes live in a folder you control. You can open it, back it up, move it to another computer, or delete it entirely whenever you like.
+      </p>
+      <p style="margin:0; color:#404a5e;">
+        If you ever decide to remove the app, uninstalling it removes everything it created. Nothing is left behind in the cloud, because nothing was ever sent there in the first place.
+      </p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">🧭 Tips for Getting the Most Out of It</h2>
+      <ul style="margin:0; padding-left:22px; color:#404a5e;">
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">Give it a week.</strong> The score becomes far more meaningful once it has a handful of real sessions to look at.</li>
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">Focus on one habit at a time.</strong> Pick the suggestion the app offers you and practise it until it feels natural, then move on.</li>
+        <li style="margin-bottom:10px;"><strong style="color:#12172a;">Don't chase a perfect number.</strong> The goal is a steady upward trend, not a flawless week.</li>
+        <li style="margin-bottom:0;"><strong style="color:#12172a;">Check your dashboard before a big task.</strong> A quick look at your recent weak spots can save you a lot of back-and-forth with your assistant.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">❓ Frequently Asked Questions</h2>
+      <p style="margin:0 0 6px 0; font-weight:700; color:#12172a;">Do I need to be a programmer?</p>
+      <p style="margin:0 0 16px 0; color:#404a5e;">Not at all. If you can type a message into ChatGPT, you can use NoActually. It was designed for anyone who uses AI to get work done.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#12172a;">Which AI assistants are supported?</p>
+      <p style="margin:0 0 16px 0; color:#404a5e;">Claude Code, Codex, ChatGPT and several others. The list keeps growing, so check the release notes for the newest additions.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#12172a;">Does it cost anything?</p>
+      <p style="margin:0 0 16px 0; color:#404a5e;">No. Download it, use it, and keep it for as long as you like.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#12172a;">Will it slow my computer down?</p>
+      <p style="margin:0 0 16px 0; color:#404a5e;">It is built to be extremely light and sits quietly in the background. Most people forget it is running until they glance at the icon.</p>
+
+      <p style="margin:0 0 6px 0; font-weight:700; color:#12172a;">Can I use it at work?</p>
+      <p style="margin:0 0 0 0; color:#404a5e;">Yes. Because everything stays on your own computer and never leaves it, there is nothing to send off for approval first.</p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:28px 26px; box-shadow:0 4px 16px rgba(31,36,48,0.06); border:1px solid #e6e9f2; margin-bottom:26px;">
+      <h2 style="margin:0 0 14px 0; font-size:1.45rem; font-weight:750; color:#12172a;">🛠️ Getting Help</h2>
+      <p style="margin:0 0 14px 0; color:#404a5e;">
+        If something does not work as expected, the releases page is the place to start. Each release includes short notes describing what changed in that version, which is often enough to solve a small problem on its own.
+      </p>
+      <p style="margin:0; color:#404a5e;">
+        Still stuck? Open an issue on the repository page, describe what you were doing and what happened instead, and you will get a reply. Since the project is in the open, you can also read through previous questions and answers from other users.
+      </p>
+    </section>
+
+  </main>
+
+  <footer style="text-align:center; padding:26px 16px 0 16px; color:#7b8598; font-size:0.92rem;">
+    <p style="margin:0 0 10px 0;">NoActually — a private, local-first scorecard for how you prompt and correct your AI.</p>
+    <a href="https://github.com/CarolinaRatnaS/NoActually/releases" style="color:#7c3aed; font-weight:600; text-decoration:underline;">Download NoActually</a>
+  </footer>
+
+</div>
+
+</body>
 </html>
